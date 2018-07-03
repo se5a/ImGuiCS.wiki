@@ -1,5 +1,5 @@
 
-Gotchas:
+Gotchas:  
 The third parameter offsets the graph to a moving index in an array (see code)  
 The last parameter is stride in *bytes* not elements. 
 
